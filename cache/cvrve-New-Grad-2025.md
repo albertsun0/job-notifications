@@ -42,9 +42,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Susquehanna International Group (SIG)** | New Grad: Associate Linux/Windows Engineer | Bala Cynwyd, PA | <a href="https://go.vansh.nyc/1Xz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **SpaceX** | New Grad 2027: Software Engineer New Grad - Software | Hawthorne, CA | <a href="https://go.vansh.nyc/1YB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Intel** | Physical Design Engineer (Master's) | Santa Clara, CA | <a href="https://go.vansh.nyc/1Yw?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Data Theorem** | Application Security Analyst, ISO | Denver, CO | <a href="https://go.vansh.nyc/1YH?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Cybernetic Labs** | New Grad 2027: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1XF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Cybernetic Labs** | New Grad: Software Engineer, Product | San Francisco, CA | <a href="https://go.vansh.nyc/1XG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **BNSF Railway** | New Grad 2027: Technology Trainee | Remote | <a href="https://go.vansh.nyc/1XV?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Atoms** | New Grad: AI Researcher | San Francisco, CA | <a href="https://go.vansh.nyc/1Yu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| **Amazon** | New Grad 2027: Systems Development Engineer | Seattle, WA | <a href="https://go.vansh.nyc/1Ys?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Allianz** | New Grad 2027: TechSTART Associate | Minneapolis, MN | <a href="https://go.vansh.nyc/1Y1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **Susquehanna International Group** | New Grad: Associate Linux/Windows Engineer | Remote | <a href="https://go.vansh.nyc/1Xc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | **Parasail** | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | <a href="https://go.vansh.nyc/1WE?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -107,7 +112,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🛂 | Remote | <a href="https://go.vansh.nyc/1PW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🇺🇸 | Remote | <a href="https://go.vansh.nyc/1PX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Composio** | New Grad: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1PU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
-| **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | <a href="https://go.vansh.nyc/1PT?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | <a href="https://go.vansh.nyc/1P7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Machine Learning Engineer | San Diego, CA | <a href="https://go.vansh.nyc/1P8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1OP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -217,8 +221,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Federal Reserve System** | New Grad 2027: Quantitative Fellowship Program (Master's) | Minneapolis, MN | <a href="https://go.vansh.nyc/1AM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **Booz Allen Hamilton** | New Grad 2027: ML Engineer 🛂 | Washington, DC | <a href="https://go.vansh.nyc/1M6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **Booz Allen Hamilton** | New Grad 2027: Data Scientist 🛂 | Washington, DC | <a href="https://go.vansh.nyc/1M7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | <a href="https://go.vansh.nyc/1BU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
-| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | <a href="https://go.vansh.nyc/1BW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **All Options** | New Grad 2027: Quantitative Researcher | Austin, TX | <a href="https://go.vansh.nyc/1B3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 17 |
 | **Microsoft** | Applied Sciences | Remote | <a href="https://go.vansh.nyc/1A4?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
 | **Canonical** | New Grad 2027: Graduate Software Engineer - Open Source and Linux | Remote | <a href="https://go.vansh.nyc/1Bw?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 16 |
@@ -558,7 +560,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Amazon** | New Grad 2027: Software Development Engineer 1, Annapurna Labs | Seattle, WA</br>Austin, TX</br>Cupertino, CA | <a href="https://go.vansh.nyc/Bg?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 23 |
 | **Verily** | Cloud Engineer | Raleigh, NC | <a href="https://go.vansh.nyc/AY?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Thorlabs** | Data Analyst 1 | Newton, NJ | <a href="https://go.vansh.nyc/AO?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
-| **Scopely** | Software Engineer, Machine Learning (Master's) | San Francisco, CA | <a href="https://go.vansh.nyc/AX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Rhoda AI** | Software Engineer - Rhoda Platform | Mountain View, CA | <a href="https://go.vansh.nyc/AN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Performance Software** | Software Engineer | Cedar Rapids, IA | <a href="https://go.vansh.nyc/UK?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | **Palantir** | Software Engineer, Query Engines | New York, NY | <a href="https://go.vansh.nyc/Az?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
@@ -898,10 +899,12 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Dec 11 |
 | **ManTech** | Junior Data Analyst 🇺🇸 | Sterling, VA | 🔒 | Dec 09 |
 | **Renesas Electronics** | Digital Design Engineer | Austin, TX | 🔒 | Dec 08 |
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
+| **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | 🔒 | Dec 03 |
 | **L3Harris Technologies** | Associate, Software Engineer | Palm Bay, FL | 🔒 | Dec 02 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
 | **Capgemini** | Junior Data & AI Engineer | New York, NY | 🔒 | Dec 02 |
@@ -961,6 +964,8 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Peraton** | New Grad 2027: Entry-Level Software Engineer - Ignite Innovator Program | Blacksburg, VA | 🔒 | Nov 17 |
 | **Jobgether** | New Grad 2027: Software Engineer, Open Source and Linux | Remote | 🔒 | Nov 17 |
 | **CDM Smith** | Artificial Intelligence/Machine Learning Developer | Fairfax, VA | 🔒 | Nov 17 |
+| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Nov 17 |
+| **Atoms** | New Grad: AI Researcher | San Francisco, CA</br>Mountain View, CA | 🔒 | Nov 17 |
 | **Argonne National Laboratory** | Software Engineer | Lemont, IL | 🔒 | Nov 17 |
 | **Silna Health** | AI Deployment Analyst | New York, NY | 🔒 | Nov 16 |
 | **Momentum** | New Grad 2027: Associate Cybersecurity Analyst | Dallas, TX | 🔒 | Nov 16 |
@@ -1194,6 +1199,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Applied Materials** | Software Engineer (Master's) | Chandler, AZ | 🔒 | Oct 23 |
 | **Xaira Therapeutics** | Robotics Systems & Simulation Engineer | South San Francisco, CA | 🔒 | Oct 22 |
 | **Wellmark** | Data Wrangler | Des Moines, IA | 🔒 | Oct 22 |
+| **Scopely** | Software Engineer, Machine Learning (Master's) | San Francisco, CA | 🔒 | Oct 22 |
 | **SAIC** | Software Test Engineer | Point Mugu NAWC, CA | 🔒 | Oct 22 |
 | **ResMed** | Associate Android Developer | San Diego, CA | 🔒 | Oct 22 |
 | **Raytheon Technologies** | Software Engineer I | Cedar Rapids, IA | 🔒 | Oct 22 |
