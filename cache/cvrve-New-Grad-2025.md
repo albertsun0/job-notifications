@@ -42,9 +42,13 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Super Micro Computer** | Software Engineer - Switch Design | San Jose, CA | <a href="https://go.vansh.nyc/20Z?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **Peraton** | Physical Scientist/Software Developer 🇺🇸 | John C. Stennis Space Center, MS | <a href="https://go.vansh.nyc/21l?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **MiniMed** | Software Engineer 1, Mobile Apps | San Diego, CA | <a href="https://go.vansh.nyc/21n?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Celestica** | New Grad 2027: Engineer, Program/Project Mgmt | San Jose, CA | <a href="https://go.vansh.nyc/20X?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Celestica** | New Grad 2027: Software Engineer | Austin, TX | <a href="https://go.vansh.nyc/20Y?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
 | **Capgemini** | Junior AI-Native Software Engineer | New York, NY</br>Atlanta, GA | <a href="https://go.vansh.nyc/20H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 15 |
+| **Zaimler** | Software Engineer, Query Engine | San Mateo, CA | <a href="https://go.vansh.nyc/21f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| **Zaimler** | Infrastructure Software Engineer, Cloud Deployments | San Mateo, CA | <a href="https://go.vansh.nyc/21g?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Wolverine Trading** | C++ Software Engineer | Chicago, IL | <a href="https://go.vansh.nyc/206?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **TXSE** | Core Exchange Developer | Dallas, TX | <a href="https://go.vansh.nyc/20A?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Procore Technologies** | Software Engineer - UIAM Permissions | Austin, TX | <a href="https://go.vansh.nyc/20i?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
@@ -52,6 +56,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Johns Hopkins Applied Physics Laboratory** | New Grad: Quantum Software Engineer | Laurel, MD | <a href="https://go.vansh.nyc/1ZM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Google** | Research Engineer, Polaris | Mountain View, CA | <a href="https://go.vansh.nyc/20B?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
 | **Forgerock** | Site Reliability Engineer I | Melbourne, FL | <a href="https://go.vansh.nyc/1ZD?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 14 |
+| **Clera** | Automation Engineer, Dealership Integrations | San Francisco, CA | <a href="https://go.vansh.nyc/21h?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 13 |
 | **World View Enterprises** | Software Engineer I | Tucson, AZ | <a href="https://go.vansh.nyc/1YN?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | **Susquehanna International Group (SIG)** | New Grad: Associate Linux/Windows Engineer | Bala Cynwyd, PA | <a href="https://go.vansh.nyc/1Xz?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | **SpaceX** | New Grad 2027: Software Engineer New Grad - Software | Hawthorne, CA | <a href="https://go.vansh.nyc/1YB?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -123,7 +128,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🛂 | Remote | <a href="https://go.vansh.nyc/1PW?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Honeywell Aerospace** | New Grad 2027: Cyber Security Full Time Employee 🇺🇸 | Remote | <a href="https://go.vansh.nyc/1PX?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
 | **Composio** | New Grad: Forward Deployed Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/1PU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 03 |
-| **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | <a href="https://go.vansh.nyc/1P7?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Machine Learning Engineer | San Diego, CA | <a href="https://go.vansh.nyc/1P8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Qualcomm** | Software Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/1OP?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
 | **Persimmons.ai** | New Grad: Silicon Design Engineer (AI-Driven) | San Jose, CA | <a href="https://go.vansh.nyc/1OG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 02 |
@@ -910,6 +914,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Mead & Hunt** | Junior Automation & AI Solutions Developer 🛂 | Milwaukee, WI | 🔒 | Dec 04 |
 | **SoFi** | Software Engineer, Data Platform (Master's) | Seattle, WA | 🔒 | Dec 03 |
 | **Applied Intuition** | New Grad 2027: Software Integration Engineer | Sunnyvale, CA | 🔒 | Dec 03 |
+| **Udig** | Associate Consultant, Software Engineering | Nashville, TN</br>Richmond, VA | 🔒 | Dec 02 |
 | **L3Harris Technologies** | Associate, Software Engineer | Palm Bay, FL | 🔒 | Dec 02 |
 | **Cotiviti** | Associate Software Engineer | Remote | 🔒 | Dec 02 |
 | **Capgemini** | Junior Data & AI Engineer | New York, NY | 🔒 | Dec 02 |
