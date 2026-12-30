@@ -42,12 +42,13 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | Company | Role | Location | Application/Link | Date Posted |
 | --- | --- | --- | :---: | :---: |
 | **Together AI** | New Grad 2027: Software Engineer | San Francisco, CA | <a href="https://go.vansh.nyc/2cS?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
-| **Ventura Foods** | Associate AI Engineer | Irvine, CA | <a href="https://go.vansh.nyc/2cR?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| **Mujin** | Robotics Software Engineer I, Integration (Master's) | Suwanee, GA | <a href="https://go.vansh.nyc/2d8?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| **UT MD Anderson Cancer Center** | Associate Cybersecurity Analyst | Houston, TX | <a href="https://go.vansh.nyc/2d9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer - AI-Forward | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cF?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Treatspace** | Associate Full-Stack Product Engineer | Pittsburgh, PA | <a href="https://go.vansh.nyc/2cl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **State of North Carolina** | Cloud System Engineer | Wake County, NC | <a href="https://go.vansh.nyc/2cu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| **Motorola Solutions** | Embedded Software Engineer | Allen, TX | <a href="https://go.vansh.nyc/2cY?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **GlobalFoundries** | New Grad 2027: CPU IP Design Engineer | Santa Clara, CA | <a href="https://go.vansh.nyc/2cJ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
-| **Bealls** | AI Specialist | Bradenton, FL | <a href="https://go.vansh.nyc/2cK?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | **Wellmark** | Data Wrangler | Des Moines, IA | <a href="https://go.vansh.nyc/2cc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **United Airlines** | Junior Full Stack Developer 🛂 | Chicago, IL | <a href="https://go.vansh.nyc/2c9?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | **Symbotic** | New Grad: Software Engineer, Platform | Wilmington, MA | <a href="https://go.vansh.nyc/2c1?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -89,7 +90,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **ION Group** | New Grad 2027: Software Developer, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26G?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **ION Group** | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program | Uniondale, NY | <a href="https://go.vansh.nyc/26H?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Cortex by Palo Alto Networks** | DevOps Engineer, Prisma AIRS (NetSec) 🛂 | Karnataka, IN | <a href="https://go.vansh.nyc/26I?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| **CapTech Consulting** | New Grad 2027: Data Engineering Associate Consultant 🛂 | <details><summary>**6 locations**</summary>Philadelphia, PA</br>Richmond, VA</br>Charlotte, NC</br>Columbus, OH</br>Denver, CO</br>Atlanta, GA</details> | <a href="https://go.vansh.nyc/277?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | **Parambil** | Forward Deployed Engineer | New York, NY | <a href="https://go.vansh.nyc/26f?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Actively AI** | New Grad: Applied Research Engineer | New York, NY | <a href="https://go.vansh.nyc/26A?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | **Teradyne** | Software Engineer, Compute Test | Agoura Hills, CA | <a href="https://go.vansh.nyc/26q?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -265,7 +265,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Applied Intuition** | New Grad 2027: Forward Deployed Engineer | Sunnyvale, CA | <a href="https://go.vansh.nyc/1Gu?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | **Secureframe** | New Grad 2027: Software Engineer | New York, NY | <a href="https://go.vansh.nyc/1Gh?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 21 |
 | **Williams International** | Engineer Software/Controls - Rotation | Pontiac, MI | <a href="https://go.vansh.nyc/1Fl?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
-| **Vertex Service Partners** | Junior AI Engineer | Charlotte, NC | <a href="https://go.vansh.nyc/1FM?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | **Trimont** | New Grad 2027: Technology Analyst | Atlanta, GA | <a href="https://go.vansh.nyc/1FK?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | **Qualcomm** | DSP Applications Software Engineer - ASICS Engineering | Austin, TX | <a href="https://go.vansh.nyc/1Ec?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
 | **OPOWER** | New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI) | Nashville, TN | <a href="https://go.vansh.nyc/1EQ?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 20 |
@@ -771,7 +770,6 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **SpaceX** | New Grad 2027: Engineer, Security Software | Washington, DC | <a href="https://go.vansh.nyc/Nf?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | **SpaceX** | New Grad 2027: Engineer, Security Software | Hawthorne, CA | <a href="https://go.vansh.nyc/Ng?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
 | **HPE** | Embedded Software Test Engineer | Spring, TX | <a href="https://go.vansh.nyc/Oc?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 12 |
-| **Garner Health** | New Grad 2027: Associate Applied Scientist 🛂 | New York, NY | <a href="https://go.vansh.nyc/O3?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 11 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Synthetic Aperture Radar Machine Learning Engineer, Imaging Systems | Laurel, MD | <a href="https://go.vansh.nyc/NU?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 09 |
 | **Pentair** | New Grad 2027: Engineering Leadership Development Program, Computer Science / Computer Engineering 🛂 | Apex, NC</br>Delavan, WI</br>Golden Valley, MN | <a href="https://go.vansh.nyc/O6?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
 | **Newrez** | Software Engineering TRAIL Operations Specialist | Coppell, TX | <a href="https://go.vansh.nyc/NT?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 08 |
@@ -941,11 +939,14 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Softheon** | Software Engineer I - Membership | Remote</br>United States | <a href="https://go.vansh.nyc/iG?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 12 |
 | **Tesla** | Software Engineer, Traction Control & Stability | Palo Alto, CA | <a href="https://go.vansh.nyc/ig?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Apr 05 |
 | **Qualcomm** | Embedded DSP Software Engineer | San Diego, CA | <a href="https://go.vansh.nyc/i2?s=A"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 31 |
+| **Ventura Foods** | Associate AI Engineer | Irvine, CA | 🔒 | Dec 29 |
+| **Bealls** | AI Specialist | Bradenton, FL | 🔒 | Dec 29 |
 | **Huntington Ingalls Industries** | Software Test Engineer, Associate | Columbia, MD | 🔒 | Dec 26 |
 | **tastytrade** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Tastylive** | Junior Software Engineer | Chicago, IL | 🔒 | Dec 21 |
 | **Meow** | Software Engineer 🛂 | New York, NY | 🔒 | Dec 21 |
 | **Fit Franchise Brands** | AI & Systems Integration Coordinator | Manalapan Township, NJ | 🔒 | Dec 21 |
+| **CapTech Consulting** | New Grad 2027: Data Engineering Associate Consultant 🛂 | <details><summary>**6 locations**</summary>Philadelphia, PA</br>Richmond, VA</br>Charlotte, NC</br>Columbus, OH</br>Denver, CO</br>Atlanta, GA</details> | 🔒 | Dec 21 |
 | **Smartodds** | Quant Developer, Quant Research & Execution | Remote | 🔒 | Dec 20 |
 | **Triumph Labs** | Data Engineer | San Francisco, CA | 🔒 | Dec 17 |
 | **McDonald's Corporation** | Software Engineer 1 | Chicago, IL | 🔒 | Dec 16 |
@@ -1009,6 +1010,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Aon** | New Grad 2027: Health Analytics Specialist | Chicago, IL</br>Atlanta, GA | 🔒 | Nov 23 |
 | **Adobe** | New Grad 2027: Research Scientist (Master's) | San Jose, CA | 🔒 | Nov 23 |
 | **RoadRunner** | New Grad: Forward Deployed Engineer | San Francisco, CA | 🔒 | Nov 22 |
+| **Vertex Service Partners** | Junior AI Engineer | Charlotte, NC | 🔒 | Nov 20 |
 | **Rolls-Royce** | New Grad 2027: Junior Machine Learning Engineering | Indianapolis, IN | 🔒 | Nov 20 |
 | **Parsons** | Associate Software Engineer 🇺🇸 | Remote | 🔒 | Nov 20 |
 | **neurohire.ai** | Python Developer (Master's) | Remote | 🔒 | Nov 20 |
@@ -1460,6 +1462,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | **Applied Materials** | Logistics Automation | Santa Clara, CA | 🔒 | Sep 14 |
 | **L3Harris Technologies** | Software Engineer | Salt Lake City, UT | 🔒 | Sep 11 |
 | **L3Harris Technologies** | Software Engineer | Salt Lake City, UT | 🔒 | Sep 11 |
+| **Garner Health** | New Grad 2027: Associate Applied Scientist 🛂 | New York, NY | 🔒 | Sep 11 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Robotics & Autonomous Systems Engineer, Tailored Autonomous Systems | Laurel, MD | 🔒 | Sep 10 |
 | **Johns Hopkins Applied Physics Laboratory** | New Grad 2027: Electrical or Computer Engineer, Miniature Device Technologies | Laurel, MD | 🔒 | Sep 10 |
 | **GE Vernova** | AI Engineer | Greenville, SC | 🔒 | Sep 10 |
